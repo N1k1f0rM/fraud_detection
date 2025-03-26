@@ -1,0 +1,16 @@
+pandas
+numpy
+matplotlib 
+seaborn
+scikit-learn
+catboost
+xgboost
+lightgbm
+autogluon
+optuna
+imblearn
+miceforest
+tqdm
+boto3
+jupyter
+dotenv
